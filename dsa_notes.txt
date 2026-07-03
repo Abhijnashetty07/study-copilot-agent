@@ -1,0 +1,1 @@
+Two Pointer Technique: Use two indices moving through a data structure to reduce time complexity, often from O(n^2) to O(n). Common in array and string problems.
